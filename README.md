@@ -178,6 +178,4 @@ Future updates will include advanced AI features, analytics improvements, and in
 
 # 👨‍💻 Author
 
-Developed by Mayuresh
-
----
+Developed by Mayuresh Parbat 
