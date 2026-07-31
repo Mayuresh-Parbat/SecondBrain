@@ -22,3 +22,4 @@
 - Knowledge Graph
 - Voice Notes
 - Goal Tracking
+- Authentication
